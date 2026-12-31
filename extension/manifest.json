@@ -1,11 +1,14 @@
 {
   "manifest_version": 3,
   "name": "JSON Viewer Lite",
-  "version": "0.1.0",
-  "description": "自动排版独立 JSON 页面，可切换原文和复制。所有数据只在当前页面处理。",
+  "version": "0.2.1",
+  "description": "本地 JSON 工作台：自动排版、折叠、搜索、复制路径、压缩与导出。点击图标打开编辑器。",
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_title": "打开 JSON 工作台" },
+  "background": { "service_worker": "open.js" },
   "content_scripts": [{
     "matches": ["https://*/*", "http://*/*"],
-    "js": ["viewer.js"],
+    "js": ["vendor/scanner.js", "model.js", "ui.js", "viewer.js"],
     "run_at": "document_idle"
   }]
 }
