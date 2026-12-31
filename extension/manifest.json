@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "JSON Viewer Lite",
+  "version": "0.1.0",
+  "description": "自动排版独立 JSON 页面，可切换原文和复制。所有数据只在当前页面处理。",
+  "content_scripts": [{
+    "matches": ["https://*/*", "http://*/*"],
+    "js": ["viewer.js"],
+    "run_at": "document_idle"
+  }]
+}
