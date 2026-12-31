@@ -4,7 +4,7 @@ JSON Viewer Lite 是一款用于调试 API 和查看本地 JSON 文件的 Chrome
 
 **所有 JSON 都在浏览器内处理。** 扩展不会上传数据或保存输入历史，关闭工作台前请下载需要保留的结果。
 
-[安装与更新](#安装与更新) · [工作台预览](#工作台预览) · [使用](#使用) · [实现与边界](#实现与边界)
+[**下载最新版 Chrome 扩展 ZIP**](https://github.com/spe-shun/json-viewer-lite/releases/latest/download/json-viewer-lite.zip) · [安装与更新](#安装与更新) · [工作台预览](#工作台预览) · [使用](#使用) · [实现与边界](#实现与边界)
 
 ## 适用场景
 
@@ -19,12 +19,14 @@ JSON Viewer Lite 是一款用于调试 API 和查看本地 JSON 文件的 Chrome
 
 扩展使用 Chrome Manifest V3，无须安装 npm 依赖或构建。
 
-1. [下载源码 ZIP](https://github.com/spe-shun/json-viewer-lite/archive/refs/heads/master.zip) 并解压到长期保留的目录，或运行 `git clone https://github.com/spe-shun/json-viewer-lite.git`。
+1. [**下载最新版 Chrome 扩展 ZIP**](https://github.com/spe-shun/json-viewer-lite/releases/latest/download/json-viewer-lite.zip)，将 `json-viewer-lite.zip` 解压到长期保留的目录。
 2. 在 Chrome 地址栏打开 `chrome://extensions/`，启用「开发者模式」。如果已安装其他 JSON 查看器，建议先停用，避免重复处理同一响应。
-3. 点击「加载已解压的扩展程序」，选择仓库内含有 `manifest.json` 的 [extension/](extension/) 目录。
+3. 点击「加载已解压的扩展程序」，选择解压后直接包含 `manifest.json` 的文件夹。
 4. 从 Chrome 扩展菜单打开 JSON Viewer Lite，点击「试用示例」。搜索 `小陈`，选中结果后点击「复制路径」，应得到 `$.users[1].name`。
 
-Chrome 会持续从该目录加载扩展，请保留它。更新时先保存工作台内容，在原位置更新源码，然后到扩展管理页重新加载，刷新已打开的接口页。
+Chrome 会持续从该目录加载扩展，请保留它。更新时先保存工作台内容，将新版扩展包解压到原目录，然后到扩展管理页重新加载，刷新已打开的接口页。
+
+如果从 Git 仓库安装，请在第 3 步选择仓库中的 [extension/](extension/) 目录。
 
 ## 工作台预览
 
